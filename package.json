@@ -1,0 +1,20 @@
+{
+  "name": "capbleu-turf",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx --yes serve out -l 8080",
+    "predev": "node scripts/generer-og.mjs",
+    "prebuild": "node scripts/generer-og.mjs",
+    "og": "node scripts/generer-og.mjs",
+    "nouvelle": "node scripts/nouvelle-revue.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "next": "15.5.31",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}

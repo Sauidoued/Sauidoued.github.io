@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-20",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Vincennes",
+    "numero": 4,
+    "prix": "Prix de Briare",
+    "allocation": "59.000 €",
+    "discipline": "Attelé",
+    "categorie": "Course D",
+    "sexe": "Mâles",
+    "mention": "Course Européenne",
+    "distance": "2.700 m",
+    "piste": "Grande Piste",
+    "corde": "Gauche",
+    "partants": 18,
+    "depart": "14h15"
+  },
+  "pronos": {
+    "coupSur": [12],
+    "favoris": [16, 8, 2],
+    "outsiders": [11, 15, 10],
+    "danger": [13]
+  },
+  "jeux": [
+    { "label": "COUPLÉ / TRIO", "chevaux": [12, 16, 11, 13] },
+    { "label": "Sélection A", "chevaux": [12, 16, 11, 13, 8, 2] },
+    { "label": "Sélection B", "chevaux": [12, 11, 13, 15, 10, 16], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": null
+}
