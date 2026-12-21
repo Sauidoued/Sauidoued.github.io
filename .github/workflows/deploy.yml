@@ -30,7 +30,7 @@ jobs:
       - name: Construire le site (et les images de partage)
         run: npm run build
         env:
-          NEXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io
+          NEXT_PUBLIC_SITE_URL: https://sauidoued.github.io
 
       - name: Désactiver Jekyll
         run: touch out/.nojekyll
