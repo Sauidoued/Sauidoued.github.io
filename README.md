@@ -84,6 +84,9 @@ Après la course, remplace `"resultat": null` par l'ordre d'arrivée :
 "resultat": { "arrivee": [12, 16, 8, 11, 2] }
 ```
 
+(Version courte acceptée aussi : `"resultat": [12, 16, 8, 11, 2]`. Remets
+`"resultat": null` tant que l'arrivée n'est pas connue — surtout pas de `X`.)
+
 Le site calcule alors tout seul :
 
 - **Coup sûr gagnant** si ton coup sûr est 1er (et « placé » s'il est dans les 3 premiers)

@@ -284,7 +284,7 @@ function lireRevues() {
   if (!fs.existsSync(DOSSIER_REVUES)) return [];
   return fs
     .readdirSync(DOSSIER_REVUES)
-    .filter((f) => f.endsWith('.json'))
+    .filter((f) => f.endsWith('.json') || /^\d{4}-\d{2}-\d{2}$/.test(f))
     .map((f) => {
       try {
         return JSON.parse(fs.readFileSync(path.join(DOSSIER_REVUES, f), 'utf8').replace(/^\uFEFF/, ''));

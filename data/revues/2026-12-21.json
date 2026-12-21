@@ -28,5 +28,5 @@
     { "label": "Sélection B", "chevaux": [3, 14, 6, 5, 9, 10], "accent": true }
   ],
   "commentaire": "",
-  "resultat": [X, X, X, X, X]
+  "resultat": null
 }
