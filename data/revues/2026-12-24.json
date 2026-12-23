@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-24",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Vincennes",
+    "numero": 6,
+    "prix": "Prix de Plesse",
+    "allocation": "56.000 €",
+    "discipline": "Trot attelé",
+    "categorie": "Course D",
+    "sexe": "7 ans",
+    "mention": "Départ à l'autostart",
+    "distance": "2.100 m",
+    "piste": "Grande piste",
+    "corde": "Gauche",
+    "partants": 16,
+    "depart": "14h15"
+  },
+  "pronos": {
+    "coupSur": [5],
+    "favoris": [14, 1, 3],
+    "outsiders": [4, 11, 2],
+    "danger": [8]
+  },
+  "jeux": [
+    { "label": "COUPLÉ / TRIO", "chevaux": [5, 14, 4, 8] },
+    { "label": "Sélection A", "chevaux": [5, 14, 4, 8, 1, 3] },
+    { "label": "Sélection B", "chevaux": [5, 4, 11, 8, 2, 1], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": null 
+}
