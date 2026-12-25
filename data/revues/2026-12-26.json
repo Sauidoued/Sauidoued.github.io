@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-26",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Vincennes",
+    "numero": 4,
+    "prix": "Prix de Strasbourg",
+    "allocation": "75.000 €",
+    "discipline": "Trot attelé",
+    "categorie": "Course B",
+    "sexe": "Mâchefer",
+    "mention": "8, 9 et 10 ans",
+    "distance": "2.700 m",
+    "piste": "Grande piste",
+    "corde": "Gauche",
+    "partants": 14,
+    "depart": "14h15"
+  },
+  "pronos": {
+    "coupSur": [12],
+    "favoris": [14, 10, 5],
+    "outsiders": [8, 0, 0],
+    "danger": [9]
+  },
+  "jeux": [
+    { "label": "COUPLÉ / TRIO", "chevaux": [12, 14, 8, 9] },
+    { "label": "Sélection A", "chevaux": [12, 14, 8, 9, 10, 5] },
+    { "label": "Sélection B", "chevaux": [12, 8, 9, 0, 0, 10], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": null
+} 
