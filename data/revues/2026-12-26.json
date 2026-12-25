@@ -23,7 +23,7 @@
     "danger": [9]
   },
   "jeux": [
-    { "label": "COUPLÉ / TRIO", "chevaux": [12, 14, 8, 9] },
+    { "label": "Jumelé G/P", "chevaux": [12, 14, 8, 9] },
     { "label": "Sélection A", "chevaux": [12, 14, 8, 9, 10, 5] },
     { "label": "Sélection B", "chevaux": [12, 8, 9, 0, 0, 10], "accent": true }
   ],
