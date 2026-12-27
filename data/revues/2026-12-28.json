@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-28",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Pau",
+    "numero": 5,
+    "prix": "Prix Tekide (Prix Georges Pastre)",
+    "allocation": "83.000 €",
+    "discipline": "Haies",
+    "categorie": "Handicap divisé",
+    "sexe": "4 ans",
+    "mention": "Première épreuve",
+    "distance": "3.500 m",
+    "piste": "Gazon",
+    "corde": "Droite",
+    "partants": 18,
+    "depart": "12h55"
+  },
+  "pronos": {
+    "coupSur": [2],
+    "favoris": [8, 14, 4],
+    "outsiders": [12, 16, 3],
+    "danger": [13]
+  },
+  "jeux": [
+    { "label": "Jumelé G/P", "chevaux": [2, 13, 12, 8] },
+    { "label": "Sélection A", "chevaux": [2, 13, 12, 8, 14, 4] },
+    { "label": "Sélection B", "chevaux": [2, 12, 16, 3, 13, 4], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": null
+} 
