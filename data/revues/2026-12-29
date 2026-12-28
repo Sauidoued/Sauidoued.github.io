@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-29",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Vincennes",
+    "numero": 1,
+    "prix": "Prix de Craon",
+    "allocation": "68.000 €",
+    "discipline": "Attelé",
+    "categorie": "Course C",
+    "sexe": "Mâles ",
+    "mention": "Course Européenne",
+    "distance": "2.700 m",
+    "piste": "Grande Piste",
+    "corde": "Gauche",
+    "partants": 13,
+    "depart": "12h55"
+  },
+  "pronos": {
+    "coupSur": [1],
+    "favoris": [11, 2, 6],
+    "outsiders": [5, 9, 10],
+    "danger": [4]
+  },
+  "jeux": [
+    { "label": "Jumelé G/P", "chevaux": [1, 11, 4, 5] },
+    { "label": "Sélection A", "chevaux": [1, 11, 4, 5, 2, 6] },
+    { "label": "Sélection B", "chevaux": [1, 5, 9, 10, 4, 2], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": null
+} 
