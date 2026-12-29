@@ -2,30 +2,30 @@
   "date": "2026-12-30",
   "course": {
     "reunion": "R1",
-    "hippodrome": "Vincennes",
+    "hippodrome": "Deauville",
     "numero": 1,
-    "prix": "Prix de Craon",
-    "allocation": "68.000 €",
-    "discipline": "Attelé",
-    "categorie": "Course C",
-    "sexe": "Mâles ",
-    "mention": "Course Européenne",
-    "distance": "2.700 m",
-    "piste": "Grande Piste",
-    "corde": "Gauche",
-    "partants": 13,
+    "prix": "Prix de Giverny",
+    "allocation": "50.900 €",
+    "discipline": "Plat",
+    "categorie": "Classe 2",
+    "sexe": "4 ans",
+    "mention": "Première épreuve",
+    "distance": "1.600 m",
+    "piste": "PSF",
+    "corde": "Droite",
+    "partants": 16,
     "depart": "12h55"
   },
   "pronos": {
-    "coupSur": [1],
-    "favoris": [11, 2, 6],
-    "outsiders": [5, 9, 10],
-    "danger": [4]
+    "coupSur": [12],
+    "favoris": [3, 10, 8],
+    "outsiders": [16, 5, 15],
+    "danger": [13]
   },
   "jeux": [
-    { "label": "Jumelé G/P", "chevaux": [1, 11, 4, 5] },
-    { "label": "Sélection A", "chevaux": [1, 11, 4, 5, 2, 6] },
-    { "label": "Sélection B", "chevaux": [1, 5, 9, 10, 4, 2], "accent": true }
+    { "label": "Jumelé G/P", "chevaux": [12, 13, 16, 3] },
+    { "label": "Sélection A", "chevaux": [12, 13, 16, 3, 10, 8] },
+    { "label": "Sélection B", "chevaux": [12, 13, 16, 5, 15], "accent": true }
   ],
   "commentaire": "",
   "resultat": null
