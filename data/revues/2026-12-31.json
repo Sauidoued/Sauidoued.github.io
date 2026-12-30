@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Deauville",
+    "numero": 1,
+    "prix": "Prix de Giverny",
+    "allocation": "50.900 €",
+    "discipline": "Plat",
+    "categorie": "Classe 2",
+    "sexe": "4 ans",
+    "mention": "Première épreuve",
+    "distance": "1.600 m",
+    "piste": "PSF",
+    "corde": "Droite",
+    "partants": 16,
+    "depart": "12h55"
+  },
+  "pronos": {
+    "coupSur": [12],
+    "favoris": [3, 10, 8],
+    "outsiders": [16, 5, 15],
+    "danger": [13]
+  },
+  "jeux": [
+    { "label": "Jumelé G/P", "chevaux": [12, 13, 16, 3] },
+    { "label": "Sélection A", "chevaux": [12, 13, 16, 3, 10, 8] },
+    { "label": "Sélection B", "chevaux": [12, 13, 16, 5, 15], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": null
+} 
