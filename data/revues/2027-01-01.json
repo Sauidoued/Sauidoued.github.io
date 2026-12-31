@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "course": {
     "reunion": "R1",
     "hippodrome": "Vincennes",
     "numero": 6,
-    "prix": "Prix de Salvanhac",
-    "allocation": "68.000 €",
+    "prix": "Prix Dominik Cordeau - Prix d'Angoulème",
+    "allocation": "71.000 €",
     "discipline": "Attelé ",
-    "categorie": "Course C",
-    "sexe": "Juments",
+    "categorie": "Course A",
+    "sexe": "Départ à l’autostart",
     "mention": "Course Européenne",
-    "distance": "2.700 m",
+    "distance": "2.100 m",
     "piste": "Grande Piste",
     "corde": "Gauche ",
-    "partants": 15,
+    "partants": 16,
     "depart": "14h15"
   },
   "pronos": {
