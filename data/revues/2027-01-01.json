@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Vincennes",
+    "numero": 6,
+    "prix": "Prix de Salvanhac",
+    "allocation": "68.000 €",
+    "discipline": "Attelé ",
+    "categorie": "Course C",
+    "sexe": "Juments",
+    "mention": "Course Européenne",
+    "distance": "2.700 m",
+    "piste": "Grande Piste",
+    "corde": "Gauche ",
+    "partants": 15,
+    "depart": "14h15"
+  },
+  "pronos": {
+    "coupSur": [9],
+    "favoris": [14, 5, 12],
+    "outsiders": [4, 6, 3],
+    "danger": [10]
+  },
+  "jeux": [
+    { "label": "Jumelé G/P", "chevaux": [9, 14, 10, 4] },
+    { "label": "Sélection A", "chevaux": [9, 14, 10, 4, 5, 12] },
+    { "label": "Sélection B", "chevaux": [9, 4, 6, 3, 10, 5], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": [14, 12, 9, 4, 8] 
+} 
