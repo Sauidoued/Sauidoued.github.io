@@ -17,16 +17,16 @@
     "depart": "14h15"
   },
   "pronos": {
-    "coupSur": [9],
-    "favoris": [14, 5, 12],
-    "outsiders": [4, 6, 3],
-    "danger": [10]
+    "coupSur": [3],
+    "favoris": [1, 4, 14],
+    "outsiders": [12, 16, 10],
+    "danger": [6]
   },
   "jeux": [
-    { "label": "Jumelé G/P", "chevaux": [9, 14, 10, 4] },
-    { "label": "Sélection A", "chevaux": [9, 14, 10, 4, 5, 12] },
-    { "label": "Sélection B", "chevaux": [9, 4, 6, 3, 10, 5], "accent": true }
+    { "label": "Jumelé G/P", "chevaux": [3, 14, 12, 6] },
+    { "label": "Sélection A", "chevaux": [3, 14, 12, 6, 4, 14] },
+    { "label": "Sélection B", "chevaux": [3, 6, 12, 16, 10, 14], "accent": true }
   ],
   "commentaire": "",
-  "resultat": [14, 12, 9, 4, 8] 
+  "resultat": null 
 } 
