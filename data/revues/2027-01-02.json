@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-02",
+  "course": {
+    "reunion": "R1",
+    "hippodrome": "Vincennes",
+    "numero": 4,
+    "prix": "Prix de Nozay",
+    "allocation": "59.000 €",
+    "discipline": "Attelé ",
+    "categorie": "Course D",
+    "sexe": "Mâchefer",
+    "mention": "Course Européenne",
+    "distance": "2.700 m",
+    "piste": "Grande Piste",
+    "corde": "Gauche ",
+    "partants": 18,
+    "depart": "14h15"
+  },
+  "pronos": {
+    "coupSur": [3],
+    "favoris": [1, 4, 14],
+    "outsiders": [12, 16, 10],
+    "danger": [6]
+  },
+  "jeux": [
+    { "label": "Jumelé G/P", "chevaux": [3, 14, 12, 6] },
+    { "label": "Sélection A", "chevaux": [3, 14, 12, 6, 4, 14] },
+    { "label": "Sélection B", "chevaux": [3, 6, 12, 16, 10, 14], "accent": true }
+  ],
+  "commentaire": "",
+  "resultat": null 
+} 
