@@ -4,28 +4,28 @@
     "reunion": "R1",
     "hippodrome": "Vincennes",
     "numero": 4,
-    "prix": "Prix de Nozay",
-    "allocation": "59.000 €",
+    "prix": "Prix de Bourgogne-Amerique Races Q5",
+    "allocation": "120.000 €",
     "discipline": "Attelé ",
-    "categorie": "Course D",
-    "sexe": "Mâchefer",
-    "mention": "Course Européenne",
-    "distance": "2.700 m",
+    "categorie": "Groupe II",
+    "sexe": "Départ à l’autostart",
+    "mention": "Course Internationale",
+    "distance": "2.100 m",
     "piste": "Grande Piste",
     "corde": "Gauche ",
     "partants": 18,
     "depart": "14h15"
   },
   "pronos": {
-    "coupSur": [10],
-    "favoris": [18, 15, 12],
-    "outsiders": [3, 16, 2],
-    "danger": [8]
+    "coupSur": [2],
+    "favoris": [5, 6, 7],
+    "outsiders": [4, 1, 8],
+    "danger": [3]
   },
   "jeux": [
-    { "label": "Jumelé G/P", "chevaux": [10, 18, 3, 8] },
-    { "label": "Sélection A", "chevaux": [10, 18, 3, 8, 12, 12] },
-    { "label": "Sélection B", "chevaux": [10, 3, 16, 2, 8, 15], "accent": true }
+    { "label": "Jumelé G/P", "chevaux": [2, 3, 5, 4] },
+    { "label": "Sélection A", "chevaux": [2, 3, 5, 4, 6, 7] },
+    { "label": "Sélection B", "chevaux": [2, 3, 4, 1, 8, 6], "accent": true }
   ],
   "commentaire": "",
   "resultat": null 
